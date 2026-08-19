@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shimna Sherin — Full-Stack Developer</title>
+<meta name="description" content="Shimna Sherin — MERN full-stack developer building production systems for inventory, scheduling, study workflows and hiring. React, Node.js, Express, MongoDB.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Grain / noise overlay for premium texture -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Signature element: system rail (scrollspy nav, desktop only) -->
+<nav class="rail" aria-label="Section navigation">
+  <div class="rail-line" aria-hidden="true"><div class="rail-pulse"></div></div>
+  <ul class="rail-list">
+    <li><a href="#hero" data-rail="hero"><span class="rail-dot"></span><span class="rail-label">Index</span></a></li>
+    <li><a href="#work" data-rail="work"><span class="rail-dot"></span><span class="rail-label">Work</span></a></li>
+    <li><a href="#stack" data-rail="stack"><span class="rail-dot"></span><span class="rail-label">Stack</span></a></li>
+    <li><a href="#about" data-rail="about"><span class="rail-dot"></span><span class="rail-label">About</span></a></li>
+    <li><a href="#contact" data-rail="contact"><span class="rail-dot"></span><span class="rail-label">Contact</span></a></li>
+  </ul>
+</nav>
+
+<!-- Top bar (mobile nav + logo) -->
+<header class="topbar">
+  <a href="#hero" class="logo">SHIMNA SHERIN<span class="logo-dot">.</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#" class="mobile-resume" id="mobileResumeLink">Resume ↗</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow reveal">
+        <span class="status-dot"></span>MERN FULL-STACK DEVELOPER
+      </p>
+
+      <h1 class="hero-headline">
+        <span class="line reveal" style="--d:0">I build systems</span>
+        <span class="line reveal" style="--d:1">people actually</span>
+        <span class="line reveal accent-word" style="--d:2">rely&nbsp;on<span class="cursor-blink">.</span></span>
+      </h1>
+
+      <p class="hero-sub reveal" style="--d:3">
+        Four live products, one habit: turning messy real-world workflows —
+        stock rooms, waiting rooms, study desks, job hunts — into software
+        people open every day. I work end to end, from schema to shipped UI.
+      </p>
+
+      <div class="hero-cta reveal" style="--d:4">
+        <a href="#work" class="btn btn-primary magnetic"><span>View the work</span></a>
+        <a href="#" id="resumeLink" class="btn btn-ghost magnetic"><span>Get résumé ↗</span></a>
+      </div>
+    </div>
+
+    <!-- Live systems ticker -->
+    <div class="ticker-wrap reveal" style="--d:5">
+      <p class="ticker-label">SHIPPED &amp; RUNNING</p>
+      <div class="ticker" id="ticker">
+        <div class="ticker-track">
+          <span class="ticker-item"><i class="dot dot-live"></i>Sales &amp; Inventory System</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>Online Appointment System</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>StudySync</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>TJ Job Hub</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>Sales &amp; Inventory System</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>Online Appointment System</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>StudySync</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>TJ Job Hub</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true"><span></span>Scroll</div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section id="work" class="work">
+    <div class="section-head">
+      <p class="section-eyebrow reveal">/ 02 — SELECTED WORK</p>
+      <h2 class="section-title reveal">Systems in production,<br>not screenshots in a folder.</h2>
+      <p class="section-desc reveal">Every project below is live. Click a case to see how it's built — the problem, the approach, and the stack that ships it.</p>
+    </div>
+
+    <div class="project-list" id="projectList">
+
+      <!-- PROJECT 1 -->
+      <article class="project reveal" data-project="inventory">
+        <button class="project-summary" aria-expanded="false">
+          <span class="project-index">01</span>
+          <span class="project-name">Sales &amp; Inventory System</span>
+          <span class="project-tags-inline">
+            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+          </span>
+          <span class="project-toggle" aria-hidden="true">
+            <span class="status-pill"><i class="dot dot-live"></i>LIVE</span>
+            <span class="chevron">＋</span>
+          </span>
+        </button>
+
+        <div class="project-panel">
+          <div class="project-panel-inner">
+            <div class="mockup mockup-inventory" aria-hidden="true">
+              <div class="mockup-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-url">sales-inventory-five.vercel.app</span>
+              </div>
+              <div class="mockup-body">
+                <div class="mockup-sidebar">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <div class="mockup-main">
+                  <div class="mockup-stats">
+                    <div class="stat-block"></div><div class="stat-block"></div><div class="stat-block"></div>
+                  </div>
+                  <div class="mockup-chart">
+                    <div class="bar" style="--h:40%"></div>
+                    <div class="bar" style="--h:70%"></div>
+                    <div class="bar" style="--h:55%"></div>
+                    <div class="bar" style="--h:85%"></div>
+                    <div class="bar" style="--h:60%"></div>
+                    <div class="bar" style="--h:95%"></div>
+                    <div class="bar" style="--h:50%"></div>
+                  </div>
+                  <div class="mockup-rows">
+                    <div class="row"></div><div class="row"></div><div class="row"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <p class="project-desc">
+                A stock and sales console for small retail operations: products, categories,
+                stock levels and daily sales sit in one dashboard instead of three spreadsheets.
+                Built to answer one question fast — <em>what's moving, and what's about to run out.</em>
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Solo full-stack build</li>
+                <li><span>Focus</span>CRUD-heavy data modelling, real-time stock updates, dashboard UX</li>
+                <li><span>Stack</span>React · Node.js · Express · MongoDB · REST API</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://sales-inventory-five.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
+                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 2 -->
+      <article class="project reveal" data-project="appointment">
+        <button class="project-summary" aria-expanded="false">
+          <span class="project-index">02</span>
+          <span class="project-name">Online Appointment System</span>
+          <span class="project-tags-inline">
+            <span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB</span>
+          </span>
+          <span class="project-toggle" aria-hidden="true">
+            <span class="status-pill"><i class="dot dot-live"></i>LIVE</span>
+            <span class="chevron">＋</span>
+          </span>
+        </button>
+
+        <div class="project-panel">
+          <div class="project-panel-inner">
+            <div class="mockup mockup-appointment" aria-hidden="true">
+              <div class="mockup-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-url">online-appointment-system.vercel.app</span>
+              </div>
+              <div class="mockup-body mockup-body-calendar">
+                <div class="cal-grid">
+                  <span></span><span></span><span class="hit"></span><span></span>
+                  <span></span><span class="hit"></span><span></span><span></span>
+                  <span></span><span></span><span></span><span class="hit"></span>
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <div class="cal-slots">
+                  <div class="slot"></div><div class="slot slot-active"></div><div class="slot"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <p class="project-desc">
+                Booking software that replaces the phone call. Clients pick a slot, providers
+                manage a live schedule, and double-bookings become structurally impossible
+                instead of something staff have to remember to check.
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Solo full-stack build</li>
+                <li><span>Focus</span>Availability logic, conflict-free slot booking, admin scheduling view</li>
+                <li><span>Stack</span>React · Node.js · Express · MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://online-appointment-system.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
+                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 3 -->
+      <article class="project reveal" data-project="studysync">
+        <button class="project-summary" aria-expanded="false">
+          <span class="project-index">03</span>
+          <span class="project-name">StudySync</span>
+          <span class="project-tags-inline">
+            <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
+          </span>
+          <span class="project-toggle" aria-hidden="true">
+            <span class="status-pill"><i class="dot dot-live"></i>LIVE</span>
+            <span class="chevron">＋</span>
+          </span>
+        </button>
+
+        <div class="project-panel">
+          <div class="project-panel-inner">
+            <div class="mockup mockup-study" aria-hidden="true">
+              <div class="mockup-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-url">study-sync-app.vercel.app</span>
+              </div>
+              <div class="mockup-body mockup-body-kanban">
+                <div class="kanban-col">
+                  <div class="kcard"></div><div class="kcard short"></div>
+                </div>
+                <div class="kanban-col">
+                  <div class="kcard checked"></div><div class="kcard"></div><div class="kcard short"></div>
+                </div>
+                <div class="kanban-col">
+                  <div class="kcard checked"></div><div class="kcard checked short"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <p class="project-desc">
+                A study planner for students juggling more subjects than hours. Tasks get
+                scheduled, progress gets tracked per subject, and the plan adjusts instead
+                of guilt-tripping you when it slips.
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Solo full-stack build</li>
+                <li><span>Focus</span>Task/subject data model, progress tracking, planner UX</li>
+                <li><span>Stack</span>React · Node.js · Express · MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://study-sync-app.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
+                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 4 -->
+      <article class="project reveal" data-project="jobhub">
+        <button class="project-summary" aria-expanded="false">
+          <span class="project-index">04</span>
+          <span class="project-name">TJ Job Hub</span>
+          <span class="project-tags-inline">
+            <span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB</span>
+          </span>
+          <span class="project-toggle" aria-hidden="true">
+            <span class="status-pill"><i class="dot dot-live"></i>LIVE</span>
+            <span class="chevron">＋</span>
+          </span>
+        </button>
+
+        <div class="project-panel">
+          <div class="project-panel-inner">
+            <div class="mockup mockup-jobhub" aria-hidden="true">
+              <div class="mockup-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-url">tj-job-hub.vercel.app</span>
+              </div>
+              <div class="mockup-body mockup-body-list">
+                <div class="joblist-item"><span class="jl-bar"></span><span class="jl-tag"></span></div>
+                <div class="joblist-item"><span class="jl-bar"></span><span class="jl-tag"></span></div>
+                <div class="joblist-item active"><span class="jl-bar"></span><span class="jl-tag"></span></div>
+                <div class="joblist-item"><span class="jl-bar"></span><span class="jl-tag"></span></div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <p class="project-desc">
+                A job-search hub that keeps listings, filters and applications in one place —
+                built so searching for work feels less like fifteen open tabs and more like
+                one clear list.
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Solo full-stack build</li>
+                <li><span>Focus</span>Search &amp; filter logic, listing data model, application flow</li>
+                <li><span>Stack</span>React · Node.js · Express · MongoDB</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://tj-job-hub.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
+                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECT 5 — the portfolio itself -->
+      <article class="project reveal" data-project="portfolio">
+        <button class="project-summary" aria-expanded="false">
+          <span class="project-index">05</span>
+          <span class="project-name">This Portfolio</span>
+          <span class="project-tags-inline">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JS</span>
+          </span>
+          <span class="project-toggle" aria-hidden="true">
+            <span class="status-pill"><i class="dot dot-live"></i>LIVE</span>
+            <span class="chevron">＋</span>
+          </span>
+        </button>
+
+        <div class="project-panel">
+          <div class="project-panel-inner">
+            <div class="mockup mockup-portfolio" aria-hidden="true">
+              <div class="mockup-chrome">
+                <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
+                <span class="chrome-url">shimnasherin.dev</span>
+              </div>
+              <div class="mockup-body mockup-body-portfolio">
+                <div class="pf-nav"><span></span><span></span><span></span></div>
+                <div class="pf-hero"><span class="pf-line"></span><span class="pf-line short"></span></div>
+                <div class="pf-cards"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <p class="project-desc">
+                Yes, this site is a project too. No component library, no template —
+                hand-built with a scroll-driven system rail, custom motion, and
+                interactive case studies designed to survive a recruiter's first six seconds.
+              </p>
+              <ul class="project-meta">
+                <li><span>Role</span>Design &amp; build</li>
+                <li><span>Focus</span>Motion design, accessibility, performance on a zero-dependency stack</li>
+                <li><span>Stack</span>Semantic HTML5 · CSS3 · Vanilla JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="#hero" class="link-arrow">Back to top ↑</a>
+                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ STACK ============ -->
+  <section id="stack" class="stack">
+    <div class="section-head">
+      <p class="section-eyebrow reveal">/ 03 — STACK</p>
+      <h2 class="section-title reveal">Comfortable across<br>the whole request lifecycle.</h2>
+    </div>
+
+    <div class="stack-grid">
+      <div class="stack-group reveal">
+        <h3>Frontend</h3>
+        <ul>
+          <li>React</li><li>JavaScript (ES6+)</li><li>HTML5 &amp; CSS3</li><li>Tailwind CSS</li><li>Responsive UI</li>
+        </ul>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Backend</h3>
+        <ul>
+          <li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>Authentication &amp; sessions</li>
+        </ul>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Data</h3>
+        <ul>
+          <li>MongoDB</li><li>Mongoose</li><li>Schema design</li><li>Query optimization</li>
+        </ul>
+      </div>
+      <div class="stack-group reveal">
+        <h3>Tooling</h3>
+        <ul>
+          <li>Git &amp; GitHub</li><li>Vercel deployment</li><li>Postman</li><li>VS Code</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about">
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="section-eyebrow reveal">/ 04 — ABOUT</p>
+        <h2 class="section-title reveal">Software that fits how people actually work.</h2>
+        <p class="reveal">
+          I'm a MERN full-stack developer who likes projects with a real workflow behind
+          them — a shop that needs to track stock, a clinic that needs a calendar that
+          doesn't double-book, a student who needs a plan that survives contact with a
+          bad week. That's the thread through everything I've built.
+        </p>
+        <p class="reveal">
+          <!-- [PLACEHOLDER] Swap this paragraph for your real background: education,
+               years coding, what got you into full-stack dev, what you're learning next. -->
+          I handle a project end to end — data modelling, API design, and the interface
+          on top of it — and I care as much about the empty state and the loading spinner
+          as I do about the main feature.
+        </p>
+      </div>
+      <div class="about-facts reveal">
+        <div class="fact"><span class="fact-num">05</span><span class="fact-label">Live products shipped</span></div>
+        <div class="fact"><span class="fact-num">100%</span><span class="fact-label">MERN stack, end to end</span></div>
+        <div class="fact"><span class="fact-num">01</span><span class="fact-label">Person doing design, build &amp; deploy</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <p class="section-eyebrow reveal">/ 05 — CONTACT</p>
+    <h2 class="contact-title reveal">Let's build the<br>next system.</h2>
+    <p class="contact-sub reveal">Open to full-stack roles and freelance builds. The fastest way to reach me is email.</p>
+
+    <div class="contact-links reveal">
+      <a href="mailto:shimnahamzam@gmail.com" class="contact-link magnetic">
+        <span class="contact-link-label">Email</span>
+        <span class="contact-link-value">shimnahamzam@gmail.com ↗</span>
+      </a>
+      <a href="tel:+918547552423" class="contact-link magnetic">
+        <span class="contact-link-label">Phone</span>
+        <span class="contact-link-value">+91 85475 52423 ↗</span>
+      </a>
+      <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="contact-link magnetic">
+        <span class="contact-link-label">GitHub</span>
+        <span class="contact-link-value">github.com/shimnaa-sherinn-m ↗</span>
+      </a>
+      <a href="https://www.linkedin.com/in/shimna-sherinn" target="_blank" rel="noopener" class="contact-link magnetic">
+        <span class="contact-link-label">LinkedIn</span>
+        <span class="contact-link-value">linkedin.com/in/shimna-sherinn ↗</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Shimna Sherin. Built from scratch — no template.</p>
+  <a href="#hero" class="footer-top">Back to top ↑</a>
+</footer>
+
+<!-- Interactive Resume Modal -->
+<div id="resumeModal" class="modal-overlay" aria-hidden="true" role="dialog" aria-labelledby="resumeTitle">
+  <div class="modal-content" role="document">
+    <button class="modal-close" id="closeResume" aria-label="Close resume modal">&times;</button>
+    
+    <div class="resume-sheet">
+      <div class="resume-header">
+        <h2 id="resumeTitle" class="resume-name">Shimna Sherin</h2>
+        <p class="resume-subtitle">MERN Full-Stack Developer</p>
+        <div class="resume-contacts">
+          <a href="mailto:shimnahamzam@gmail.com">shimnahamzam@gmail.com</a>
+          <span>·</span>
+          <a href="tel:+918547552423">+91 85475 52423</a>
+          <span>·</span>
+          <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener">github.com/shimnaa-sherinn-m</a>
+          <span>·</span>
+          <a href="https://www.linkedin.com/in/shimna-sherinn" target="_blank" rel="noopener">linkedin.com/in/shimna-sherinn</a>
+        </div>
+      </div>
+      
+      <div class="resume-section">
+        <h3 class="resume-section-title">Professional Summary</h3>
+        <p class="resume-text">
+          Result-oriented MERN stack developer with a strong track record of designing, building, and deploying live production applications. Passionate about transforming complex real-world workflows into intuitive, high-performance web applications. Experienced in full-cycle development from robust MongoDB schema design and RESTful Express APIs to clean, accessible React interfaces.
+        </p>
+      </div>
+      
+      <div class="resume-section">
+        <h3 class="resume-section-title">Technical Skills</h3>
+        <div class="resume-skills-grid">
+          <div class="skill-category"><strong>Frontend:</strong> React, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Responsive Design, Web Accessibility (a11y)</div>
+          <div class="skill-category"><strong>Backend &amp; Database:</strong> Node.js, Express.js, RESTful APIs, JWT Auth, MongoDB, Mongoose, Schema Design</div>
+          <div class="skill-category"><strong>Tools &amp; DevOps:</strong> Git &amp; GitHub, Vercel, Render, Postman, VS Code, Chrome DevTools</div>
+        </div>
+      </div>
+      
+      <div class="resume-section">
+        <h3 class="resume-section-title">Selected Projects</h3>
+        
+        <div class="resume-project-item">
+          <div class="resume-project-header">
+            <span class="resume-project-name">Sales &amp; Inventory System</span>
+            <span class="resume-project-tech">React · Node.js · Express · MongoDB</span>
+          </div>
+          <p class="resume-text">Developed a full-featured inventory console for small retail operations. Designed robust schema models to support inventory tracking, product categorization, real-time stock status monitoring, and daily sales dashboards, replacing manual spreadsheets.</p>
+        </div>
+        
+        <div class="resume-project-item">
+          <div class="resume-project-header">
+            <span class="resume-project-name">Online Appointment System</span>
+            <span class="resume-project-tech">React · Node.js · Express · MongoDB</span>
+          </div>
+          <p class="resume-text">Built appointment scheduling software featuring conflict-free slot booking logic. Implemented distinct user/doctor roles, availability status updates, and a dynamic scheduling panel that effectively eliminates double-booking.</p>
+        </div>
+        
+        <div class="resume-project-item">
+          <div class="resume-project-header">
+            <span class="resume-project-name">StudySync</span>
+            <span class="resume-project-tech">React · Node.js · Express · MongoDB</span>
+          </div>
+          <p class="resume-text">Created a comprehensive productivity application for students. Integrated subject-specific goal planners, task lists, calendar agendas, and visual analytics to track student learning velocity and progress.</p>
+        </div>
+
+        <div class="resume-project-item">
+          <div class="resume-project-header">
+            <span class="resume-project-name">TJ Job Hub</span>
+            <span class="resume-project-tech">React · Node.js · Express · MongoDB</span>
+          </div>
+          <p class="resume-text">Designed a comprehensive recruitment portal. Built robust search and filter capabilities, job seeker profiles with application tracking, and an employer dashboard to post, manage, and review listings.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="modal-actions">
+      <button id="printResume" class="btn btn-primary"><span>Print / Save as PDF ↗</span></button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
