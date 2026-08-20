@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en" class="no-js">
 <head>
-<script>document.documentElement.classList.replace('no-js', 'js');</script>
+<script>document.documentElement.classList.remove('no-js'); document.documentElement.classList.add('js');</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shimna Sherin — Full-Stack Developer</title>
-<meta name="description" content="Shimna Sherin — MERN full-stack developer building production systems for inventory, scheduling, study workflows and hiring. React, Node.js, Express, MongoDB.">
+<meta name="description" content="Shimna Sherin — MERN full-stack developer building production systems for inventory, appointment booking, course tracking and hiring. React, Node.js, Express, MongoDB.">
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -55,36 +55,40 @@
         <span class="status-dot"></span>MERN FULL-STACK DEVELOPER
       </p>
 
+      <div class="hero-intro reveal" style="--d:0">
+        Hi, I'm <span class="hero-name-highlight">Shimna Sherin</span>
+      </div>
+
       <h1 class="hero-headline">
-        <span class="line reveal" style="--d:0">I build systems</span>
-        <span class="line reveal" style="--d:1">people actually</span>
-        <span class="line reveal accent-word" style="--d:2">rely&nbsp;on<span class="cursor-blink">.</span></span>
+        <span class="line reveal" style="--d:1">I build systems</span>
+        <span class="line reveal" style="--d:2">people actually</span>
+        <span class="line reveal accent-word" style="--d:3">rely&nbsp;on<span class="cursor-blink">.</span></span>
       </h1>
 
-      <p class="hero-sub reveal" style="--d:3">
+      <p class="hero-sub reveal" style="--d:4">
         Four live products, one habit: turning messy real-world workflows —
         stock rooms, waiting rooms, study desks, job hunts — into software
         people open every day. I work end to end, from schema to shipped UI.
       </p>
 
-      <div class="hero-cta reveal" style="--d:4">
+      <div class="hero-cta reveal" style="--d:5">
         <a href="#work" class="btn btn-primary magnetic"><span>View the work</span></a>
         <a href="#" id="resumeLink" class="btn btn-ghost magnetic"><span>Get résumé ↗</span></a>
       </div>
     </div>
 
     <!-- Live systems ticker -->
-    <div class="ticker-wrap reveal" style="--d:5">
+    <div class="ticker-wrap reveal" style="--d:6">
       <p class="ticker-label">SHIPPED &amp; RUNNING</p>
       <div class="ticker" id="ticker">
         <div class="ticker-track">
           <span class="ticker-item"><i class="dot dot-live"></i>Sales &amp; Inventory System</span>
-          <span class="ticker-item"><i class="dot dot-live"></i>Online Appointment System</span>
-          <span class="ticker-item"><i class="dot dot-live"></i>StudySync</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>Appointment Booking System</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>Course Learning Tracker</span>
           <span class="ticker-item"><i class="dot dot-live"></i>TJ Job Hub</span>
           <span class="ticker-item"><i class="dot dot-live"></i>Sales &amp; Inventory System</span>
-          <span class="ticker-item"><i class="dot dot-live"></i>Online Appointment System</span>
-          <span class="ticker-item"><i class="dot dot-live"></i>StudySync</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>Appointment Booking System</span>
+          <span class="ticker-item"><i class="dot dot-live"></i>Course Learning Tracker</span>
           <span class="ticker-item"><i class="dot dot-live"></i>TJ Job Hub</span>
         </div>
       </div>
@@ -161,7 +165,7 @@
               </ul>
               <div class="project-links">
                 <a href="https://sales-inventory-five.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
-                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+                <a href="https://github.com/shimnaa-sherinn-m/sales-inventory.git" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
               </div>
             </div>
           </div>
@@ -172,7 +176,7 @@
       <article class="project reveal" data-project="appointment">
         <button class="project-summary" aria-expanded="false">
           <span class="project-index">02</span>
-          <span class="project-name">Online Appointment System</span>
+          <span class="project-name">Appointment Booking System</span>
           <span class="project-tags-inline">
             <span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB</span>
           </span>
@@ -187,7 +191,7 @@
             <div class="mockup mockup-appointment" aria-hidden="true">
               <div class="mockup-chrome">
                 <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
-                <span class="chrome-url">online-appointment-system.vercel.app</span>
+                <span class="chrome-url">appointment-booking-system-jade-six.vercel.app</span>
               </div>
               <div class="mockup-body mockup-body-calendar">
                 <div class="cal-grid">
@@ -214,8 +218,8 @@
                 <li><span>Stack</span>React · Node.js · Express · MongoDB</li>
               </ul>
               <div class="project-links">
-                <a href="https://online-appointment-system.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
-                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+                <a href="https://appointment-booking-system-jade-six.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
+                <a href="https://github.com/shimnaa-sherinn-m/appointment-booking-system.git" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
               </div>
             </div>
           </div>
@@ -226,7 +230,7 @@
       <article class="project reveal" data-project="studysync">
         <button class="project-summary" aria-expanded="false">
           <span class="project-index">03</span>
-          <span class="project-name">StudySync</span>
+          <span class="project-name">Course Learning Tracker</span>
           <span class="project-tags-inline">
             <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span>
           </span>
@@ -241,7 +245,7 @@
             <div class="mockup mockup-study" aria-hidden="true">
               <div class="mockup-chrome">
                 <span class="chrome-dot"></span><span class="chrome-dot"></span><span class="chrome-dot"></span>
-                <span class="chrome-url">study-sync-app.vercel.app</span>
+                <span class="chrome-url">course-learning-tracker.vercel.app</span>
               </div>
               <div class="mockup-body mockup-body-kanban">
                 <div class="kanban-col">
@@ -258,9 +262,9 @@
 
             <div class="project-details">
               <p class="project-desc">
-                A study planner for students juggling more subjects than hours. Tasks get
-                scheduled, progress gets tracked per subject, and the plan adjusts instead
-                of guilt-tripping you when it slips.
+                A dynamic course planner and study dashboard. Tasks get scheduled, learning
+                progress gets tracked per subject, and visual progress charts help students
+                manage their coursework effectively.
               </p>
               <ul class="project-meta">
                 <li><span>Role</span>Solo full-stack build</li>
@@ -268,8 +272,8 @@
                 <li><span>Stack</span>React · Node.js · Express · MongoDB</li>
               </ul>
               <div class="project-links">
-                <a href="https://study-sync-app.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
-                <a href="https://github.com/shimnaa-sherinn-m" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
+                <a href="https://course-learning-tracker.vercel.app/" target="_blank" rel="noopener" class="link-arrow">View live site →</a>
+                <a href="https://github.com/shimnaa-sherinn-m/course-learning-tracker.git" target="_blank" rel="noopener" class="link-arrow">GitHub Repo ↗</a>
               </div>
             </div>
           </div>
@@ -521,7 +525,7 @@
         
         <div class="resume-project-item">
           <div class="resume-project-header">
-            <span class="resume-project-name">Online Appointment System</span>
+            <span class="resume-project-name">Appointment Booking System</span>
             <span class="resume-project-tech">React · Node.js · Express · MongoDB</span>
           </div>
           <p class="resume-text">Built appointment scheduling software featuring conflict-free slot booking logic. Implemented distinct user/doctor roles, availability status updates, and a dynamic scheduling panel that effectively eliminates double-booking.</p>
@@ -529,7 +533,7 @@
         
         <div class="resume-project-item">
           <div class="resume-project-header">
-            <span class="resume-project-name">StudySync</span>
+            <span class="resume-project-name">Course Learning Tracker</span>
             <span class="resume-project-tech">React · Node.js · Express · MongoDB</span>
           </div>
           <p class="resume-text">Created a comprehensive productivity application for students. Integrated subject-specific goal planners, task lists, calendar agendas, and visual analytics to track student learning velocity and progress.</p>
